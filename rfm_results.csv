@@ -1,0 +1,9 @@
+CustomerID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Segment
+C101,1,3,73700,4,4,4,12,Champions
+C102,18,2,58400,1,3,4,8,Loyal Customers
+C103,11,2,57900,3,4,3,10,Champions
+C104,21,1,15600,1,1,2,4,At Risk
+C105,15,1,2000,2,1,1,4,At Risk
+C106,13,1,14400,2,2,2,6,Potential Loyalists
+C107,8,1,57300,3,2,3,8,Loyal Customers
+C108,5,1,1800,4,3,1,8,Loyal Customers
